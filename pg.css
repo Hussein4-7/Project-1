@@ -1,0 +1,63 @@
+body { 
+  font-family: system-ui,sans-serif; 
+  background: url("Kl.jpeg") no-repeat center center / cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  animation: bgMove 15s ease infinite; 
+  overflow: hidden;
+  margin: 0;
+}
+
+@keyframes bgMove {
+  0%   { background-position: 50% 40%; }
+  50%  { background-position: 100% 40%; }
+  100% { background-position: 50% 40%; }
+}
+
+#p {
+  max-width: 500px;
+  width: 90%;
+  background: rgba(255, 213, 223, 0.1);
+  color: #f0f0f5;
+  border: 1px solid rgba(255, 213, 223, 0.7);
+  border-radius: 30px;
+  text-align: center;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+input {
+  font-size: 20px;
+  height: 45px;
+  width: 100%;
+  border-radius: 25px;
+  border: none;
+  margin: 10px 0;
+  padding: 5px 15px;
+  box-sizing: border-box;
+}
+
+.pulse {
+  position: relative;
+  animation: pulse 5s infinite;
+}
+
+@keyframes pulse {
+  0%   { transform: scale(.9); }
+  50%  { transform: scale(1.1); }
+  100% { transform: scale(.9); }
+}
+#h {
+  width: 200px;
+  height: 45px;
+  background: linear-gradient(to right, #6affa2, #e3ff80, #ffa96a, #8c3ae8, #512aff, #55acff, #55ff97);
+  background-size: 200% 100%;
+  background-position: left;
+  transition: background-position 3s;
+}
+
+#h:hover {
+  background-position: right;
+}
